@@ -20,7 +20,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-repository: andrey-hilux/github-hls-video-player 
+repository: ANOLD671/hls-player 
 
 output: web
 # this property is useful for conditional filtering of content that is separate from the PDF.
@@ -146,9 +146,9 @@ description: >- # this means to ignore newlines until next element
 pages_dir: ""
 
 # Needed for sitemap.xml file only
-url: https://andrey-hilux.github.io/github-hls-video-player
+url: https://ANOLD671.github.io/hls-player
 #https://river-6-605.rtbcdn.ru/stream/genetta-406.ntv.rutube.ru/PMgh5G6zPdY4IfowmiOBHw/1778864421/3aa782bace452e7c4b9f81d767512147/1080p_stream.m3u8
 # Resource name in the url
-baseurl: '/github-hls-video-player'
+baseurl: '/hls-player'
 
 encoding: UTF-8

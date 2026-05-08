@@ -22,7 +22,7 @@ Unfortunately, all the major desktop browsers except for Safari are missing HLS 
 
 #### My HLS Video Stream
 
-{% include tutorial.html url="JTdCJTIyY29uZiUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYW5kcmV5LWhpbHV4LmdpdGh1Yi5pbyUyRmdpdGh1Yi1obHMtdmlkZW8tcGxheWVyJTJGdmlkZW8lMkZobHMlMkZteXZpZGVvJTJGY29uZi5qc29uJTIyJTdE" %}
+{% include tutorial.html url="JTdCJTIyY29uZiUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGQU5PTEQ2NzEuZ2l0aHViLmlvJTJGaGxzLXBsYXllciUyRnZpZGVvJTJGaGxzJTJGbXl2aWRlbyUyRmNvbmYuanNvbiUyMiU3RA==" %}
 
 #### How to use
 
